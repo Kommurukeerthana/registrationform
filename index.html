@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body,button{
+            background-image: -webkit-linear-gradient(180deg,rgb(237, 111, 132),rgb(98, 98, 238));
+        }
+        .container{
+            height:500px;
+            width:650px;
+            background-color: white;
+            margin-left: 30%;
+            margin-top: 60px;
+            border:transparent;
+            border-radius: 5px;
+            padding-left: 20px;
+            padding-top: 10px;
+        }
+        .full{
+            height:300px;
+            width: 100px;
+            position:relative;
+        }
+        .name{
+            height:300px;
+            width:300px;
+            position:absolute;
+            left:320px;
+            bottom:5px;
+            top:80px;
+            margin-left: 30px;
+        }
+        .gender{
+            width:500px;
+        }
+        .f{
+            padding-left: 120px;
+        }
+        .p{
+            padding-left:110px;
+        }
+        u{
+            text-decoration-color:rgb(113, 113, 244);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="full">
+   <h1><u>Re</u>gistration</h1>
+   <br>
+   <label id="name"><b>Full Name</b></label>
+    </br>
+    <input type="text" style="height:30px;width:250px" placeholder="Enter your name" required>
+</br></br>
+<div class="email">
+    <label id="Email"><b>Email</b></label>
+   </br>
+<input type="email" style="height:30px;width:250px" placeholder="Enter your email" required>
+</br><br>
+<div class="pass">
+<label id="pwd"><b>Password</b></label>
+    </br>
+   <input type="password" style="height:30px;width:250px" placeholder="Enter your password" required>
+   <br><br>
+</div>   
+</div>
+<div class="name">
+   <label id="username"><b>Username</b></label>
+   </br>
+   <input type="text" style="height:30px;width:250px" placeholder="Enter your username" required>
+   <br><br>
+   <label id="phone"><b>Phone Number</b></label>
+   </br>
+   <input type="text" style="height:30px;width:250px" placeholder="Enter your number" required>
+   <br><br>
+   <label id="cpwd"><b>Confirm Password</b></label>
+  </br>
+<input type="password" style="height:30px;width:250px" placeholder="Confirm your password" required>
+</div>
+<div class="gender">
+    <label id="gender"><b>Gender</b></label>
+    <br><br>
+    <input type="radio" name="gender">
+    <label>Male</label>
+    <span class="f">
+    <input type="radio" name="gender">
+    <label >Female</label>
+    </span>
+    <span class="p">
+    <input type="radio" name="gender">
+    <label>Prefer not to say</label>
+    </span>
+    </div>
+    <br>
+    <button style="height:40px;width:610px;color: white;border: transparent;" id="button" onclick="Register()">Register</button>
+     <script>
+        function Register(){
+            let FullName=document.getElementById("name").value;
+            let Password=document.getElementById("pwd").value;
+            let Username=document.getElementById("username").value;
+            let Confirm=document.getElementById("cpwd").value;
+            if(name.length<5){
+                alert("Name must be more than 5 characters")
+            }
+            else if(cpwd!=pwd){
+                alert("passwords are not matched")
+            }
+            else if(username==name){
+                alert("name and username shouldnot be same")
+            }
+            else{
+            text="Form submitted successfully...!!!"
+            }
+        }
+     </script>
+</body>
+</html>
